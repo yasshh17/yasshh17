@@ -1,15 +1,17 @@
-# Hi there, I'm Yash Tambakhe! 
+# Hi there, I'm Yash Tambakhe!
+
 ![Profile Views](https://komarev.com/ghpvc/?username=yasshh17&color=blue)
 
 ## **Software Engineer · Building production AI agents and systems**
 
 ---
 
-## About Me  
-- 🎓 MS in Information Systems @ Northeastern University  
-- 💻 I build scalable web apps, cloud infra, and backend services.  
+## About Me
+
+- 🎓 MS in Information Systems @ Northeastern University
+- 💻 I build scalable web apps, cloud infra, and backend services.
 - 🔭 Current focus: small, fast production services, distributed systems, and AI-driven tooling.
-- ⚡ I prefer clean code, strong tests, and pragmatic design. 
+- ⚡ I prefer clean code, strong tests, and pragmatic design.
 - 🤖 Making amazing AI projects that blend creativity with real world impact.
 
 ---
@@ -43,36 +45,52 @@
 
 ---
 
-## Featured Projects  
+## Featured Projects
 
 - **[Vettan](https://github.com/yasshh17/vettan-ai)** · [Live](https://vettan-ai.vercel.app): Research app that splits a question into 3–4 parallel web searches, ranks the results and streams a cited report. Open to the public, with Redis-shared rate limits, moderation, daily spend caps, PostgreSQL row-level security, Sentry and a 50-question benchmark. FastAPI, Next.js, PostgreSQL.
+
 - **[Purpose-bound authorization for AI agents](https://github.com/yasshh17/purpose-bound-auth)** (independent research): Travel-booking testbed comparing no authorization, role-based and purpose-bound access using signed task-bound tokens. Purpose-bound controls blocked 20/20 unauthorized attempts versus 10/20 for role-based, with 0/15 legitimate requests wrongly denied.
+
 - **[Azure-em](https://github.com/yasshh17/azure-em)** · [Live](https://azure-em.vercel.app): Claude tool-use agent for property management that chooses among 5 Pydantic-validated tools over tenant, lease, maintenance and vendor data (fictional dataset). Anthropic API, FastAPI, Next.js.
+
 - **[DistroIQ](https://github.com/yasshh17/Distroiq)** · [Live](https://distroiq.vercel.app): AI operations assistant prototype for distribution companies, with a RAG pipeline and streaming responses over simulated data.
+
 - **[Nyanta](https://github.com/yasshh17/nyanta)**: RAG chatbot that answers questions over your PDF, DOCX and TXT files and cites the source file and chunk for each answer. LangChain, Pinecone, Groq, Streamlit.
+
 - **[AWS deployment in Terraform](https://github.com/yasshh17/Scalable-Web-Application-Deployment-using-AWS-and-Terraform-)**: Web application infrastructure on AWS defined as code, with load balancing and a CI/CD pipeline.
 
-📌 *More projects on my [GitHub](https://github.com/yasshh17?tab=repositories)*  
+📌 *More projects on my [GitHub](https://github.com/yasshh17?tab=repositories)*
 
 ---
 
-## GitHub Stats  
+## Research Interests
+
+- Human-centered and explainable AI (XAI)
+- Agentic AI security and governance
+- Reliable autonomous AI systems
+- Human-AI interaction and oversight
+- Purpose-bound authorization for AI agents
+
+---
+
+## GitHub Stats
 
 <div align="center">
-  
-![](https://github-readme-stats.vercel.app/api?username=yasshh17&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true)
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yasshh17&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yasshh17&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true)
 
-![](https://streak-stats.demolab.com/?user=yasshh17&theme=tokyonight&hide_border=true)
+![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yasshh17&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&size_weight=1&count_weight=1)
 
-![](https://github-readme-activity-graph.vercel.app/graph?username=yasshh17&theme=tokyo-night&hide_border=true&area=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=yasshh17&theme=tokyonight&hide_border=true)
 
 </div>
 
-## Connect With Me  
+---
+
+## Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Yash_Tambakhe-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/yash-tambakhe/)
-[![Email](https://img.shields.io/badge/Email-yashtambakhe@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashtambakhe@gmail.com) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-181717?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yashtambakhe.com)
+[![Email](https://img.shields.io/badge/Email-yashtambakhe@gmail.com-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashtambakhe@gmail.com)
 
 ✨ *Let's build something amazing together!* 🚀
